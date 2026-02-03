@@ -1,0 +1,12 @@
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.input,
+.select {
+  padding: 6px;
+  min-width: 160px;
+}

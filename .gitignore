@@ -1,0 +1,24 @@
+# Node
+node_modules/
+dist/
+build/
+
+# Env
+.env
+.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+
+# Vite
+frontend/learning-path-advisor/node_modules/
+frontend/dist/
+
+# Backend
+backend/node_modules/
+backend/dist/
