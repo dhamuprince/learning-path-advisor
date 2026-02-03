@@ -1,4 +1,4 @@
-import type { LearningResource } from '../models/learningResource';
+import type { LearningResource } from '../models/LearningResource';
 
 const BASE_URL = 'http://localhost:3000/api/resources';
 
